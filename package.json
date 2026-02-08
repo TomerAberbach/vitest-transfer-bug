@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "test": "vitest test"
+  },
+	"dependencies": {
+		"vitest": "^4.0.18"
+	}
+}
